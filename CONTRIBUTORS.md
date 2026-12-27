@@ -2,14 +2,16 @@
 
 ## Maintainer
 
-- **Bogdan (zititank)**, [@zititank](https://github.com/zititank). Built the pipeline, ran the data-integrity and
-  instability audits, wrote and hashed the pre-registered protocols, presented the project at the oral defense,
-  and prepared this public release.
+- **Bogdan (zititank)**, [@zititank](https://github.com/zititank). Main contributor and maintainer. Built the
+  pipeline, ran the data-integrity and instability audits, wrote and hashed the pre-registered protocols,
+  presented the project at the oral defense, and prepared this public release.
 
 ## Hackathon team
 
-- **AdetyTy**, [@AdetyTy](https://github.com/AdetyTy). Hackathon teammate - ML and data.
-- **Qwertyqwerty579**, [@Qwertyqwerty579](https://github.com/Qwertyqwerty579). Hackathon teammate - ML and data.
+- **AdetyTy**, [@AdetyTy](https://github.com/AdetyTy). Technical lead and ML engineer; contributed to model
+  implementation and data analysis.
+- **Qwertyqwerty579**, [@Qwertyqwerty579](https://github.com/Qwertyqwerty579). Hackathon team lead; led the
+  overall model design and leave-one-subject-out validation.
 
 ## Acknowledgements
 

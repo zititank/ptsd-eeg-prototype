@@ -5,21 +5,21 @@ script before any group table was produced, and no subject was relabelled or dro
 data are confidential ([DATA_ACCESS.md](../DATA_ACCESS.md)), so the audit's per-batch signal statistics, file
 metadata and defect lists stay private; this page gives the conclusions and the model-level checks.
 
-## Verdict
+## Summary
 
 - **The data were not damaged in transfer.** The files are byte-identical across independent snapshots, and the
   rest-file signals match the hashes recorded by the earlier model version.
-- **The source data contain real defects**, present from the moment they were delivered. The one that matters:
-  control batch B (46 of the 66 training controls) contains no physiological EEG.
+- **Control batch B fails the recording-quality checks.** All 46 rest files lack an alpha peak, and the batch fails
+  the audit's other label-free checks.
 
-## 1. Control batch B is not EEG
+## 1. Control batch B fails the alpha check
 
 The audit's checks are label-free. On real scalp EEG, neighbouring electrodes are strongly correlated (the two
 frontal electrodes see every blink) and eyes-closed rest shows an alpha peak. In control batch B none of the 46
 rest files has an alpha peak (46/46), and the batch fails the audit's other label-free checks as well.
 
-The most likely explanations are recording without skin contact, a grounding fault, or a different export tool.
-That is our hypothesis, not an established fact; what would settle it is listed in
+Possible explanations include poor skin contact, a grounding fault, or a different export tool. These are
+hypotheses; information that could distinguish them is listed in
 [limitations.md](limitations.md#data-that-would-change-our-conclusions).
 
 The figure shows the pattern on **synthetic** signals only; no data of the cohort are plotted.
@@ -37,8 +37,8 @@ The figure shows the pattern on **synthetic** signals only; no data of the cohor
 | Set A EEG features separating batch B from valid controls (healthy vs healthy) | AUC 0.85 |
 | EDF header fields alone predicting PTSD vs control | AUC 0.970 |
 
-A PTSD marker cannot separate one healthy batch from another, and header fields cannot carry biology. Both
-negative controls point to acquisition. Removing the batch removes the effect.
+The EEG-feature and metadata controls both point to acquisition differences. Removing batch B removes most of the
+observed separation.
 
 ## 3. Other defects, in brief
 

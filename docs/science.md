@@ -15,8 +15,8 @@ from healthy controls, while giving low scores to somatoform patients and older 
 **Short answer.** Not in these data. The shipped model reaches AUC 0.816 [0.750, 0.875] against all training
 controls. That number is driven by one control batch ("control batch B", 46 of 66 training controls) whose
 recordings contain no physiological EEG. Against the 20 physiologically valid training controls the AUC is
-0.435 [0.256, 0.604], which is chance level. We found no EEG biomarker of PTSD here. What we built is a
-carefully validated, reproducible pipeline and an honest account of why the headline number is not biology.
+0.435 [0.256, 0.604], which is chance level. These data do not show an EEG biomarker of PTSD. This repository
+documents the model, its validation and the recording-quality audit.
 
 ## 2. The recording
 
