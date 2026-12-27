@@ -1,11 +1,10 @@
 # Limitations
 
-Each limitation comes with the number that shows it and where the number lives. Read this before reading any
-result as a finding.
+Key measurements and their sources are listed below.
 
 ## The limitations
 
-1. **The headline AUC is a batch artefact.** AUC 0.816 [0.750, 0.875] against all training controls, 0.982
+1. **The headline AUC reflects a batch artefact.** AUC 0.816 [0.750, 0.875] against all training controls, 0.982
    [0.937, 1.000] against control batch B alone, and 0.435 [0.256, 0.604] against the 20 valid controls. Control
    batch B (46 of 66 training controls) has no alpha peak in any file (46/46).
    EDF header fields alone separate PTSD from controls with AUC 0.970. Source: `results/metrics.csv`,

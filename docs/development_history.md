@@ -53,8 +53,8 @@ was recorded. Candidates:
 A candidate could replace v3 only if its proxy points beat v3 with a paired bootstrap lower bound above zero, its
 flip rate was no worse, and it passed safety gates G1 to G4 (leakage, batch table, inference contract,
 reproduction). C1 failed the leakage gate on its label-permutation check, C3 and C4 failed the score criterion, and
-**C2 passed everything**. It shipped as v4.0. It won by flagging fewer somatoform patients, not by finding PTSD
-better; against valid controls it stays at chance (0.435). Details: [model_selection.md](model_selection.md).
+**C2 passed the selection rule** and shipped as v4.0. It reduced false positives among somatoform patients; against
+valid controls, its AUC remained at chance (0.435). Details: [model_selection.md](model_selection.md).
 
 ## 4. C2G: the minimum-data gate (v4.1)
 

@@ -1,8 +1,7 @@
 # AI assistance disclosure
 
-**Development of this project was heavily AI-assisted.** Most code, audits, protocols, analyses and documents were
-drafted by AI coding agents working inside the author's editor, under the author's direction. This page says what
-the AI did, what safeguards do not depend on trusting it, and what the author reviewed personally.
+**Development was heavily AI-assisted.** AI coding agents drafted much of the code, audits, protocols, analyses and
+documentation under the author's direction. This page describes their contributions and the author's review.
 
 ## What the AI agents did
 
@@ -18,18 +17,17 @@ the AI did, what safeguards do not depend on trusting it, and what the author re
 
 Tools: Cursor IDE with LLM coding agents.
 
-## Safeguards that do not rely on trusting the AI
+## Checks
 
-- **Pre-registration by hash.** The decision rule and the gate were hashed before results existed; the hashes are in
-  [`protocols/`](../protocols/). An agent could not quietly move the goalposts afterwards.
+- **Pre-registration.** The decision rule and gate were hashed before results existed; hashes are in
+  [`protocols/`](../protocols/).
 - **Numbers are checked by script.** Every key number in the docs is compared with the aggregate CSVs
   ([reproducibility.md](reproducibility.md)).
 - **Bit-level reproduction.** Retrain within 5.0e-16, clean-environment difference 0.0, and a 14/14 inference
   contract.
 - **Automated privacy and confidentiality scan** over files, notebook outputs and screenshot logs, with 0 hits before
   release.
-- **Literature claims are traceable.** Every citation in [references.md](references.md) states the claim and how it
-  was used; unverifiable statements were not used.
+- **References.** [references.md](references.md) lists each source and its use.
 
 ## What the author reviewed
 

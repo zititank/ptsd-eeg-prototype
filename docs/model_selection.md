@@ -1,8 +1,8 @@
 # Model selection
 
-How the shipped model was chosen, with the rule fixed before any candidate was scored. Translated and condensed
-from the private handover. The protocol texts describe the confidential data and are not published; their hashes
-and a summary of the rule are in [`protocols/README.md`](../protocols/README.md).
+The selection rule was fixed before scoring any candidate. This page summarizes the decision and results.
+The protocol texts describe confidential data and are not published; their hashes and a summary are in
+[`protocols/README.md`](../protocols/README.md).
 
 ## Order of steps and hashes
 
