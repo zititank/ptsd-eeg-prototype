@@ -18,8 +18,6 @@
   <a href="DISCLAIMER.md"><img src="https://img.shields.io/badge/not%20a-medical%20device-red.svg" alt="Not a medical device"></a>
 </p>
 
-> **Research prototype. Not a medical device. Not for diagnosis, screening or clinical decisions.**
-
 A pipeline for scoring one-minute, eyes-closed recordings from a six-channel consumer EEG headset.
 
 The result was driven by a control batch whose 46 recordings had no alpha peak. Against the 20 controls with valid
